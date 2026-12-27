@@ -1,4 +1,5 @@
 {
+    "abandoned": true,
     "name": "dappur/dappurware-video",
     "description": "Video upport package for the Dappur Framework",
     "keywords": ["dappur", "dappurware", "framework", "video"],
